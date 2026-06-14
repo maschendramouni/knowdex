@@ -1,0 +1,8 @@
+{
+  "name": "KNOWDEX",
+  "description": "A single, intelligent universal index that ingests, normalizes, and connects your files, messages, and assets with an interactive contextual AI layer and dual-persona interfaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
